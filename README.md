@@ -1,6 +1,6 @@
 # Hi, I'm Praveen
 
-Senior backend and full stack engineer in Delhi, India. Nine years at [Niswey](https://www.niswey.com), Tech Lead since 2024, running a team of 5. I build event-driven systems in Node.js and PHP/Laravel on AWS, and applied AI (RAG) for enterprise SaaS customers. I write at [pravn.dev](https://pravn.dev).
+Senior backend and full stack engineer in Delhi, India. Nine years at [Niswey](https://www.niswey.com), I build event-driven systems in Node.js and PHP/Laravel on AWS, and applied AI (RAG) for enterprise SaaS customers. I write at [pravn.dev](https://pravn.dev).
 
 ## At work
 
