@@ -1,27 +1,33 @@
 # Hi, I'm Praveen
 
-Senior backend and full stack engineer in Delhi, India. Nine years at [Niswey](https://www.niswey.com), I build event-driven systems in Node.js and PHP/Laravel on AWS, and applied AI (RAG) for enterprise SaaS customers. I write at [pravn.dev](https://pravn.dev).
+Backend engineer in Delhi, moving into applied AI. I build event-driven messaging systems on AWS and the retrieval and agent layers that sit on top of them. Notes and write-ups at [pravn.dev](https://pravn.dev).
 
-## At work
+## What I'm working on
 
-Most of this lives in private client repos, so the public list below is the smaller half.
+- **Event-driven backends:** queues, retries, idempotency and per-tenant isolation on AWS, for messaging between CRMs and WhatsApp.
+- **Applied AI and RAG:** embeddings, retrieval over pgvector, confidence-scored answers, and human handoff when the model isn't sure.
+- **Agent workflows:** LLM agents that call tools inside real business processes, and the guardrails that keep them reliable.
+- **Agentic coding:** Claude Code plugins and CLIs that fix gaps in my own daily workflow.
+- **Learning:** Python for AI engineering, retrieval evals, and MCP.
 
-- **Vira**, a HubSpot to WhatsApp messaging pipeline on AWS (Lambda, SQS, DynamoDB, all in Terraform). Per-account lanes so one busy customer can't delay the rest, and a claim in DynamoDB before each send so a retry can't send twice. Load-tested to 1.01M messages in one run at about 2,100/sec with zero data loss.
-- **Atlas**, a RAG support agent on WhatsApp. OpenAI embeddings in pgvector, confidence-scored answers, and a handoff to a human below the threshold. Live with 5 enterprise clients.
-- A WhatsApp and HubSpot integration that grew to 300+ paying enterprise customers and about 2M messages a day.
+## Tech I work with
 
-## HubSpot
+**Languages:** Node.js, PHP, Python (learning)
+**Backend:** Laravel, REST and webhook integrations, queues and workers
+**Cloud:** AWS Lambda, SQS, DynamoDB, Terraform
+**Data and AI:** Postgres, pgvector, OpenAI API, RAG, Claude Code
 
-- [hubspot-php](https://github.com/pravnyadv/hubspot-php): a framework-free PHP SDK for HubSpot's dated APIs, with OAuth refresh, retries, pagination and webhook verification. On [Packagist](https://packagist.org/packages/pravnyadv/hubspot-php).
+## Open source
 
-## Claude Code tools
+- [hubspot-php](https://github.com/pravnyadv/hubspot-php): framework-free PHP SDK for HubSpot's APIs. OAuth refresh, retries, pagination, webhook verification. On [Packagist](https://packagist.org/packages/pravnyadv/hubspot-php).
+- [safekeys](https://github.com/pravnyadv/claude-safekeys): keeps API keys out of Claude Code's transcript. They go to the OS keychain and the agent sees only `$NAME`.
+- [cpssh](https://github.com/pravnyadv/cpssh): paste a Mac screenshot into Claude Code over SSH.
+- [claude-monday](https://github.com/pravnyadv/claude-monday): monday.com CLI and plugin that records which Claude session worked on which task and MR.
+- [claude-slack](https://github.com/pravnyadv/claude-slack): read and reply on Slack as yourself, every message drafted for approval first.
+- [harp](https://github.com/pravnyadv/harp): run many Claude Code and Codex agents side by side (unofficial Warp fork).
+- [code-reviewer](https://github.com/pravnyadv/code-reviewer): Claude Code plugin for structured review with a scripted gate.
 
-- [safekeys](https://github.com/pravnyadv/claude-safekeys): type `$:NAME=value` and the key goes to your OS keychain. Claude only ever sees `$NAME`, and tool output is masked.
-- [cpssh](https://github.com/pravnyadv/cpssh): copy a screenshot on your Mac, paste it into Claude Code running over SSH.
-- [claude-monday](https://github.com/pravnyadv/claude-monday): a monday.com CLI and skill that also tracks which Claude session worked on which task and MR.
-- [claude-slack](https://github.com/pravnyadv/claude-slack): read and reply on Slack as yourself, with every message drafted for your approval first.
-
-The plugins install from one marketplace:
+The Claude Code plugins install from one marketplace:
 
     /plugin marketplace add pravnyadv/claude-plugins
 
@@ -30,4 +36,4 @@ The plugins install from one marketplace:
 - [dev-essentials](https://github.com/pravnyadv/dev-essentials): interactive lessons on data structures and algorithms, AI engineering and system design. [Live](https://dev-essentials.pages.dev)
 - [habitrack](https://github.com/pravnyadv/habitrack): a habit tracker where quit streaks count up until you log a slip. Syncs live across devices. [Demo](https://habitrack-6yj.pages.dev/profile/demo)
 
-[Email](mailto:py3008@gmail.com) | [LinkedIn](https://www.linkedin.com/in/pravnyadv/) | [X](https://twitter.com/pravnyadv)
+[Email](mailto:py3008@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pravnyadv/) · [X](https://twitter.com/pravnyadv)
