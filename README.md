@@ -21,7 +21,6 @@ Backend engineer in Delhi, moving into applied AI. I build event-driven messagin
 
 - [hubspot-php](https://github.com/pravnyadv/hubspot-php): framework-free PHP SDK for HubSpot's APIs. OAuth refresh, retries, pagination, webhook verification. On [Packagist](https://packagist.org/packages/pravnyadv/hubspot-php).
 - [safekeys](https://github.com/pravnyadv/claude-safekeys): keeps API keys out of Claude Code's transcript. They go to the OS keychain and the agent sees only `$NAME`.
-- [cpssh](https://github.com/pravnyadv/cpssh): paste a Mac screenshot into Claude Code over SSH.
 - [claude-monday](https://github.com/pravnyadv/claude-monday): monday.com CLI and plugin that records which Claude session worked on which task and MR.
 - [claude-slack](https://github.com/pravnyadv/claude-slack): read and reply on Slack as yourself, every message drafted for approval first.
 - [harp](https://github.com/pravnyadv/harp): run many Claude Code and Codex agents side by side (unofficial Warp fork).
