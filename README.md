@@ -25,7 +25,6 @@ Backend engineer in Delhi, moving into applied AI. I build event-driven messagin
 - [claude-monday](https://github.com/pravnyadv/claude-monday): monday.com CLI and plugin that records which Claude session worked on which task and MR.
 - [claude-slack](https://github.com/pravnyadv/claude-slack): read and reply on Slack as yourself, every message drafted for approval first.
 - [harp](https://github.com/pravnyadv/harp): run many Claude Code and Codex agents side by side (unofficial Warp fork).
-- [code-reviewer](https://github.com/pravnyadv/code-reviewer): Claude Code plugin for structured review with a scripted gate.
 
 The Claude Code plugins install from one marketplace:
 
